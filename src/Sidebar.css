@@ -1,0 +1,51 @@
+/* Sidebar.css — Medium-like clean vertical navigation */
+.sidebar {
+  padding: 16px 0;
+  font-family: "Inter", sans-serif;
+}
+
+.sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  font-weight: 400;
+  cursor: pointer;
+  color: #1f2937; /* slate-800 */
+  padding: 8px 14px;
+  border-radius: 8px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.sidebar-item:hover {
+  background: #f3f4f6; /* slate-100 */
+  color: #111827;       /* slate-900 */
+}
+
+.s-icon {
+  font-size: 22px;
+  color: #374151; /* slate-700 */
+}
+
+/* Make Sidebar look clean on smaller devices */
+@media (max-width: 900px) {
+  .sidebar {
+    padding: 8px 0;
+  }
+
+  .sidebar-item {
+    font-size: 16px;
+    padding: 6px 10px;
+  }
+}
+
+/* Push content to the right of the fixed sidebar */
+.page-with-sidebar {
+  margin-left: 240px;
+}

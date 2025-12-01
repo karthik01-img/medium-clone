@@ -1,0 +1,96 @@
+/* src/Stories.css */
+.stories-page { display:flex; justify-content:center; padding:36px 16px; }
+.stories-layout { width:100%; max-width:980px; display:flex; gap:24px; }
+.stories-sidebar { width:240px; }
+.stories-main { flex:1; padding:22px 0; }
+
+.stories-heading { font-family:'Merriweather', serif; font-size:22px; margin:0 0 12px; }
+
+.stories-grid { display:grid; grid-template-columns: repeat(auto-fill,minmax(260px,1fr)); gap:14px; }
+.stories-card { background:#fff; padding:14px; border-radius:10px; box-shadow: 0 8px 20px rgba(17,24,39,0.06); cursor:pointer; transition:transform .12s ease; }
+.stories-card:hover { transform:translateY(-6px); }
+
+.s-title { margin:0 0 8px; font-family:'Merriweather', serif; font-size:16px; }
+.s-excerpt { margin:0; color:#6b7280; font-size:14px; }
+
+/* modal */
+.modal-overlay { position:fixed; inset:0; background: rgba(15, 23, 42, 0.6); display:flex; align-items:center; justify-content:center; z-index:20000; padding:18px; }
+.modal-card { background:#fff; width:100%; max-width:720px; border-radius:12px; padding:24px; box-shadow: 0 20px 50px rgba(17,24,39,0.4); position:relative; }
+.modal-close { position:absolute; right:12px; top:12px; border:0; background:transparent; font-size:18px; cursor:pointer; }
+.modal-title { margin:0 0 10px; font-family:'Merriweather', serif; }
+.modal-desc { color:#374151; line-height:1.6; }
+
+/* Push content to the right of the fixed sidebar */
+.page-with-sidebar {
+  margin-left: 240px;
+}
+.delete-btn {
+  background: #ef4444;
+  color: #fff;
+  border: 0;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-left: 10px;
+  transition: 0.2s ease;
+}
+
+.delete-btn:hover {
+  opacity: 0.9;
+}
+/* Delete Button */
+.delete-btn {
+  background: #ef4444;
+  color: #fff;
+  border: 0;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+/* Edit Button */
+.update-btn {
+  background: #0f172a;
+  color: #fff;
+  border: 0;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Edit Mode Styles */
+.edit-input,
+.edit-textarea {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 12px;
+  margin: 10px 0;
+  font-family: "Inter", sans-serif;
+}
+
+.edit-textarea {
+  height: 150px;
+  resize: vertical;
+}
+
+.save-btn {
+  background: #1e293b;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+  margin-right: 10px;
+}
+
+.cancel-btn {
+  background: #9ca3af;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+}
